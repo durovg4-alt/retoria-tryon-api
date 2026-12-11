@@ -1,0 +1,13 @@
+{
+  "name": "retoria-tryon-api",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Zero-dependency Vercel Serverless API for Retoria Home InSales AI Try-On",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node server.mjs"
+  }
+}
